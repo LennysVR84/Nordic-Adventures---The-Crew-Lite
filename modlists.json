@@ -1,0 +1,38 @@
+[
+  {
+    "$type": "ModListMetadata, Wabbajack.Lib",
+    "title": "Nordic Adventures - The Crew Lite",
+    "description": "Performance Minded Skyrim VR Modpack",
+    "author": "LennysVR84",
+    "maintainers": [
+      "github/LennysVR84"
+    ],
+    "game": "SkyrimVR",
+    "tags": [
+      "NSFW",
+      "Steam",
+      "Fantasy"
+    ],
+    "nsfw": true,
+    "image_contains_title": false,
+    "force_down": false,
+    "links": {
+      "$type": "Links, Wabbajack.Lib",
+      "image": "",
+      "readme": "https://www.nexusmods.com/skyrimspecialedition/mods/149666",
+      "download": "",
+      "machineURL": "NordicAdventuresTheCrewLite",
+      "discordURL": "https://discord.com/channels/874974449403826197/1372555916276400128"
+    },
+    "download_metadata": {
+      "$type": "DownloadMetadata, Wabbajack.Lib",
+      "Hash": "ElZ06lFEWd8=",
+      "Size": 1636806577,
+      "NumberOfArchives": 1452,
+      "SizeOfArchives": 131154851665,
+      "NumberOfInstalledFiles": 359742,
+      "SizeOfInstalledFiles": 238702879209
+    },
+    "version": "1.0.0"
+  }
+]
